@@ -1,5 +1,5 @@
 {
-  "$schema": "https://json.schemastore.org/syncpackrc.json",
+  "$schema": "./node_modules/syncpack/schema.json",
   "semverGroups": [
     {
       "dependencies": ["**"],
